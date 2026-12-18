@@ -1,6 +1,5 @@
 # Gmail-account-creator-
 Advanced python gmail account creator | multi thread | captcha | proxy support 
-
 # 🔑Features:
 
 1. Multi-account management
