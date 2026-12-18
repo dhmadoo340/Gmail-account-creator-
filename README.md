@@ -13,7 +13,6 @@ Advanced python gmail account creator | multi thread | captcha | proxy support
 9. Header.and.cookie.management
 10. fingerprint.management
 11. User-Agent management
-12. IPv4 / IPv6 support
 13. Authorized phone verification 
 14. CAPTCHA 
 15. Registration status checker
